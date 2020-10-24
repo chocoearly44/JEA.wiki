@@ -17,7 +17,7 @@ JEAToken token = new JEAToken("uporabniskoime", "geslo");
 JEAClient client = new JEAClient(token);
 
 //Izpišemo ocenjevanja
-System.out.println(client.getGrades());
+System.out.println(client.getPastEvaluations());
 ```
 
 ## Vrne
