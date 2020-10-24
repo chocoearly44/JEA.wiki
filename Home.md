@@ -4,8 +4,9 @@
 
 ## Osnovna uporabe
 1. [Namestitev knjižnjice](https://github.com/JurijTSL/JEA/blob/master/README.md#namestitev)
-2. Nastavitev [objektov](https://github.com/JurijTSL/JEA/blob/master/README.md#namestitev)
+2. Nastavitev [objektov](https://github.com/JurijTSL/JEA/wiki#jea-objekti)
 
 ## JEA Objekti
-
-*
+Knjižnica JEA bazira na uporabi objektov.
+* [JEAToken](../wiki/JEAToken)
+* [JEAClient](../wiki/JEAClient)
