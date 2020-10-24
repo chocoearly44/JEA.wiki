@@ -5,6 +5,7 @@ import tk.thesuperlab.jea.JEAToken;
 
 ## Uporaba
 Objekt ```JEAToken``` je uporabljen za avtentikacijo uporabnika v eAsistentovo omrežje.
+> :warning: : Ključ za dostop uporabnika se spremeni vsake 24 ur, zato je priporočljivo, da se objekt deklarira pred vsako deklaracijo JEAClient-a.
 
 ## Zgradba
 ```java
