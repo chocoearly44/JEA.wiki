@@ -6,8 +6,6 @@
 <h3 align="center">Uradna dokumentacija za JEA</h3>
 <br>
 
-## Osnovna uporabe
-_Knjižnica JEA bazira na uporabi objektov._
-1. [Namestitev knjižnjice](https://github.com/chocoearly44/JEA#namestitev)
-2. Deklaracija [JEAToken](../wiki/JEAToken)
-3. Deklaracija in uporaba [JEAClient](../wiki/JEAClient)
+## [Namestitev knjižnjice](https://github.com/chocoearly44/JEA#namestitev)
+## [JEAToken](../wiki/JEAToken)
+## Primer uporabe
