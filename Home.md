@@ -8,6 +8,6 @@
 
 ## Osnovna uporabe
 _Knjižnica JEA bazira na uporabi objektov._
-1. [Namestitev knjižnjice](https://github.com/JurijTSL/JEA/blob/master/README.md#namestitev)
+1. [Namestitev knjižnjice](https://github.com/chocoearly44/JEA#namestitev)
 2. Deklaracija [JEAToken](../wiki/JEAToken)
 3. Deklaracija in uporaba [JEAClient](../wiki/JEAClient)
