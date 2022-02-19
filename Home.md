@@ -1,6 +1,10 @@
-<h1 align="center">JEA Wiki</h1>
+<p align="center">
+    <img align="center" src="https://github.com/chocoearly44/JEA/blob/master/assets/icon.png?raw=true" height="150px">
+</p>
 
-<p align="center">Uradna dokumentacija za JEA</p>
+<h1 align="center">JEA Wiki</h1>
+<h3 align="center">Uradna dokumentacija za JEA</h3>
+<br>
 
 ## Osnovna uporabe
 _Knjižnica JEA bazira na uporabi objektov._
